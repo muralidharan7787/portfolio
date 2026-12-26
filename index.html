@@ -51,6 +51,70 @@
 
 
 
+
+		/* Project cards */
+		.services-1.project-card {
+			padding: 2.75em 2.25em 2.25em;
+		}
+		.services-1 .desc h3.project-title {
+			font-size: 14px;
+			line-height: 1.6;
+			margin-bottom: 36px;
+		}
+		.services-1 .desc h3.project-title:after {
+			bottom: -18px;
+			width: 40px;
+			height: 2px;
+		}
+		.services-1 .desc span.project-meta {
+			font-size: 11px;
+			letter-spacing: 2px;
+			margin-bottom: 18px;
+		}
+		.services-1 .desc .project-stack {
+			display: flex;
+			flex-wrap: wrap;
+			justify-content: center;
+			gap: 8px;
+			margin-bottom: 26px;
+		}
+		.services-1 .desc .project-stack span {
+			display: inline-block;
+			margin: 0;
+			padding: 4px 12px;
+			font-size: 12px;
+			text-transform: none;
+			color: #6ec5b8;
+			border: 1px solid rgba(110, 197, 184, 0.45);
+			border-radius: 999px;
+		}
+		.services-1 .desc .project-points {
+			text-align: left;
+			padding-left: 1.1em;
+			margin: 0;
+			padding-top: 22px;
+			border-top: 1px solid rgba(255, 255, 255, 0.08);
+		}
+		.services-1 .desc .project-points li {
+			color: #cfcfcf;
+			font-size: 15px;
+			line-height: 1.75;
+			margin-bottom: 12px;
+		}
+		.services-1 .desc .project-points li:last-child {
+			margin-bottom: 0;
+		}
+		.services-1.project-card:hover .desc span.project-meta,
+		.services-1.project-card:hover .desc .project-points li {
+			color: #1a1a1a;
+		}
+		.services-1.project-card:hover .desc .project-stack span {
+			color: #1a1a1a;
+			border-color: rgba(0, 0, 0, 0.35);
+		}
+		.services-1.project-card:hover .desc .project-points {
+			border-top-color: rgba(0, 0, 0, 0.15);
+		}
 	  </style>
 	  
 </head>
@@ -119,7 +183,7 @@
 					<div class="img-about img d-flex align-items-stretch">
 						<div class="overlay"></div>
 						<div class="img d-flex align-self-stretch align-items-center"
-							style="background-image:url(images/profile4.png);">
+							style="background-image:url(images/about.png);">
 						</div>
 					</div>
 				</div>
@@ -127,7 +191,7 @@
 					<div class="row justify-content-start pb-3">
 						<div class="col-md-12 heading-section ftco-animate">
 							<h2 class="mb-4">About Me</h2>
-							<p>Full stack mobile developer with over a year of professional experience building Flutter apps and Node.js backends. I have built multi-institution platforms, payment systems with PayU split payments and Razorpay, automated scheduling, real-time features and offline-first apps. I am strong in PostgreSQL, API security and database transactions, and I take products from database design through to Google Play and App Store release, backed by automated tests.</p>
+							<p>Full stack mobile developer with over a year of professional experience building Flutter apps and Node.js backends. I have built multi-institution platforms (including OneSlate, live on Android, iOS and the web), payment systems with PayU split payments and Razorpay, automated scheduling, real-time features and offline-first apps. I am strong in PostgreSQL, API security and database transactions, and I take products from database design through to Google Play and App Store release, backed by automated tests.</p>
 							<ul class="about-info mt-4 px-md-0 px-2">
 								<li class="d-flex"><span>Name:</span><span>Muralidharan U</span></li>
 								<li class="d-flex"><span>Email:</span><span>muralidharan25aug@gmail.com</span></li>
@@ -209,7 +273,7 @@
 								<h2>Full Stack Mobile Developer</h2>
 								<span class="position">Templeray Applied Technology Pvt. Ltd.</span>
 								<p class="date">Jul 2025 – Present</p>
-								<p><b>OneSlate:</b> management software for schools, colleges and training institutes (music, dance, sports coaching and tuition centres), made up of a parent and student app, a staff app and a web admin portal.</p>
+								<p><b>OneSlate:</b> management software for schools, colleges and training institutes (music, dance, sports coaching and tuition centres), made up of a parent and student app, a staff app and a web admin portal, all live on Android, iOS and the web.</p>
 								<ul>
 									<li><b>Payments:</b> Designed and built multi-institution fee collection on PayU split payments, with Templeray as the parent merchant and each institute as a child merchant.</li>
 									<li><b>Payment security:</b> Moved payment request creation and hash signing to the Node.js server and confirmed payments through PayU webhooks, so amounts cannot be changed from the app.</li>
@@ -255,29 +319,53 @@
 					<div id="page-3" class="page three">
 						<h2 class="heading">Skills</h2>
 						<div class="row mb-4 ftco-animate text-center">
-							<div class="col grow">
+							<div class="col-4 col-md-2 grow mb-4">
 								<img class="img-fluid mb-2 skill-img" src="images/skills/flutter.png" alt="Flutter" title="Flutter">
 								<p class="skill-title">Flutter</p>
 							</div>
-							<div class="col grow">
+							<div class="col-4 col-md-2 grow mb-4">
 								<img class="img-fluid mb-2 skill-img" src="images/skills/dart.png" alt="Dart" title="Dart">
 								<p class="skill-title">Dart</p>
 							</div>
-							<div class="col grow">
+							<div class="col-4 col-md-2 grow mb-4">
 								<img class="img-fluid mb-2 skill-img" src="images/skills/node.png" alt="Node.js" title="Node.js">
 								<p class="skill-title">Node.js</p>
 							</div>
-							<div class="col grow">
+							<div class="col-4 col-md-2 grow mb-4">
 								<img class="img-fluid mb-2 skill-img" src="images/skills/javascript.png" alt="JavaScript" title="JavaScript">
 								<p class="skill-title">JavaScript</p>
 							</div>
-							<div class="col grow">
+							<div class="col-4 col-md-2 grow mb-4">
+								<img class="img-fluid mb-2 skill-img" src="images/skills/postgresql.svg" alt="PostgreSQL" title="PostgreSQL">
+								<p class="skill-title">PostgreSQL</p>
+							</div>
+							<div class="col-4 col-md-2 grow mb-4">
 								<img class="img-fluid mb-2 skill-img" src="images/skills/firebase.png" alt="Firebase" title="Firebase">
 								<p class="skill-title">Firebase</p>
 							</div>
-							<div class="col grow">
-								<img class="img-fluid mb-2 skill-img" src="images/skills/mongo.png" alt="MongoDB" title="MongoDB">
-								<p class="skill-title">MongoDB</p>
+							<div class="col-4 col-md-2 grow mb-4">
+								<img class="img-fluid mb-2 skill-img" src="images/skills/supabase.svg" alt="Supabase" title="Supabase">
+								<p class="skill-title">Supabase</p>
+							</div>
+							<div class="col-4 col-md-2 grow mb-4">
+								<img class="img-fluid mb-2 skill-img" src="images/skills/azure.svg" alt="Azure" title="Azure">
+								<p class="skill-title">Azure</p>
+							</div>
+							<div class="col-4 col-md-2 grow mb-4">
+								<img class="img-fluid mb-2 skill-img" src="images/skills/payu.svg" alt="PayU" title="PayU">
+								<p class="skill-title">PayU</p>
+							</div>
+							<div class="col-4 col-md-2 grow mb-4">
+								<img class="img-fluid mb-2 skill-img" src="images/skills/razorpay.svg" alt="Razorpay" title="Razorpay">
+								<p class="skill-title">Razorpay</p>
+							</div>
+							<div class="col-4 col-md-2 grow mb-4">
+								<img class="img-fluid mb-2 skill-img" src="images/skills/googleplay.svg" alt="Play Console" title="Play Console">
+								<p class="skill-title">Play Console</p>
+							</div>
+							<div class="col-4 col-md-2 grow mb-4">
+								<img class="img-fluid mb-2 skill-img" src="images/skills/appstore.svg" alt="App Store Connect" title="App Store Connect">
+								<p class="skill-title">App Store Connect</p>
 							</div>
 						</div>
 						<div class="resume-wrap ftco-animate">
@@ -363,15 +451,69 @@
 
 			<div class="row">
 				<div class="col-md-4 text-center d-flex ftco-animate">
-					<div class="services-1 shadow">
+					<div class="services-1 shadow project-card">
+						<span class="icon">
+							<i class="icon-users"></i>
+						</span>
+						<div class="desc">
+							<h3 class="project-title">OneSlate – Parent and Student App</h3>
+							<span class="project-meta">Templeray · Android, iOS, Web · Live</span>
+							<div class="project-stack"><span>Flutter</span><span>Node.js</span><span>PayU</span></div>
+							<ul class="project-points">
+								<li>App for parents and students of schools, colleges and training institutes.</li>
+								<li>Fee payments through PayU split payments, with the request signed on the server and confirmed by webhooks.</li>
+								<li>Timetable view, attendance, leave and on-duty requests, and task reminders by push notification.</li>
+								<li>Multi-language support, adjustable text size, dark mode and an in-app lock.</li>
+							</ul>
+						</div>
+					</div>
+				</div>
+
+				<div class="col-md-4 text-center d-flex ftco-animate">
+					<div class="services-1 shadow project-card">
+						<span class="icon">
+							<i class="icon-briefcase"></i>
+						</span>
+						<div class="desc">
+							<h3 class="project-title">OneSlate Institute – Staff App</h3>
+							<span class="project-meta">Templeray · Android, iOS, Web · Live</span>
+							<div class="project-stack"><span>Flutter</span><span>Node.js</span></div>
+							<ul class="project-points">
+								<li>App for staff: super admin, institution manager, branch manager, coordinator, class teacher and subject teacher.</li>
+								<li>Attendance in period-wise, once-daily and twice-daily modes, plus leave and on-duty requests.</li>
+								<li>Task module where staff pick recipients from a class, section and student tree and track completion.</li>
+								<li>Timetable view for staff, with timetables built in the OneSlate web portal by automatic (greedy algorithm) or manual scheduling.</li>
+							</ul>
+						</div>
+					</div>
+				</div>
+
+				<div class="col-md-4 text-center d-flex ftco-animate">
+					<div class="services-1 shadow project-card">
+						<span class="icon">
+							<i class="icon-bus"></i>
+						</span>
+						<div class="desc">
+							<h3 class="project-title">Digistall – Hyperlocal Delivery Apps</h3>
+							<span class="project-meta">Internship, Android</span>
+							<div class="project-stack"><span>Flutter</span><span>Provider</span><span>Firebase</span><span>Google Maps and Places APIs</span></div>
+							<ul class="project-points">
+								<li>Three connected apps (customer, rider and store owner) for a 20 km delivery zone, with OTP login, catalog, cart, ride and parcel booking, and live order sync between customer and rider apps.</li>
+							</ul>
+						</div>
+					</div>
+				</div>
+
+				<div class="col-md-4 text-center d-flex ftco-animate">
+					<div class="services-1 shadow project-card">
 						<span class="icon">
 							<i class="icon-shopping-cart"></i>
 						</span>
 						<div class="desc">
-							<h3 class="mb-2">Buyer App – Procurement and Inventory System</h3>
-							<p class="mb-1"><em>Android, REST API</em></p>
-							<p><strong>Flutter • Riverpod • Node.js • Express.js • PostgreSQL • Render</strong></p>
-							<ul class="text-left pl-3">
+							<h3 class="project-title">Buyer App – Procurement and Inventory System</h3>
+							<span class="project-meta">Android, REST API</span>
+							<div class="project-stack"><span>Flutter</span><span>Riverpod</span><span>Node.js</span><span>Express.js</span><span>PostgreSQL</span><span>Render</span></div>
+							<ul class="project-points">
 								<li>Built an app and API (about 75 endpoints, 22 tables) that runs a wholesale produce supplier's work, from customer orders to purchasing, inventory, invoices, payments and profit reports.</li>
 								<li>Merged orders from different Excel and CSV formats into one buying list using SKU matching and unit conversion, and shared short stock across customers proportionally, in whole packs.</li>
 								<li>Kept money and stock figures exact using database transactions, row-level locks, decimal arithmetic and an append-only stock ledger. Covered by 230 automated tests.</li>
@@ -381,49 +523,15 @@
 				</div>
 
 				<div class="col-md-4 text-center d-flex ftco-animate">
-					<div class="services-1 shadow">
-						<span class="icon">
-							<i class="icon-qrcode"></i>
-						</span>
-						<div class="desc">
-							<h3 class="mb-2">Expo Leads – Offline Lead Capture App</h3>
-							<p class="mb-1"><em>Android</em></p>
-							<p><strong>Flutter • Riverpod • SQLite (Drift) • Google ML Kit • Google Sheets and Drive APIs • Workmanager</strong></p>
-							<ul class="text-left pl-3">
-								<li>Captures trade-show leads by QR badge scan, visiting card OCR or manual entry, with offline address lookup for 19,000+ Indian pincodes.</li>
-								<li>Stores leads on the phone first, then syncs them to Google Sheets in the background, with exponential-backoff retries and unique IDs that prevent duplicate rows. Covered by 51 automated tests.</li>
-							</ul>
-						</div>
-					</div>
-				</div>
-
-				<div class="col-md-4 text-center d-flex ftco-animate">
-					<div class="services-1 shadow">
-						<span class="icon">
-							<i class="icon-wrench"></i>
-						</span>
-						<div class="desc">
-							<h3 class="mb-2">Kaaryo – Local Services Booking Marketplace</h3>
-							<p class="mb-1"><em>Mobile, REST API</em></p>
-							<p><strong>Flutter • Riverpod • Node.js (NestJS) • PostgreSQL • Socket.IO • Razorpay • Docker • GitHub Actions</strong></p>
-							<ul class="text-left pl-3">
-								<li>One app for customers, service professionals and admins, with bookings, payments, chat, live updates and offline job management.</li>
-								<li>Blocked double bookings with a PostgreSQL exclusion constraint, and recorded Razorpay payments through signed webhooks into a double-entry ledger.</li>
-							</ul>
-						</div>
-					</div>
-				</div>
-
-				<div class="col-md-4 text-center d-flex ftco-animate">
-					<div class="services-1 shadow">
+					<div class="services-1 shadow project-card">
 						<span class="icon">
 							<i class="icon-book"></i>
 						</span>
 						<div class="desc">
-							<h3 class="mb-2">Tamil Kuralgal – Tamil Literature App (team project)</h3>
-							<p class="mb-1"><em>Android</em></p>
-							<p><strong>Flutter • Dart • flutter_local_notifications</strong></p>
-							<ul class="text-left pl-3">
+							<h3 class="project-title">Tamil Kuralgal – Tamil Literature App (team project)</h3>
+							<span class="project-meta">Android</span>
+							<div class="project-stack"><span>Flutter</span><span>Dart</span><span>flutter_local_notifications</span></div>
+							<ul class="project-points">
 								<li>Offline Tamil and English reader for all 1,330 Thirukkural couplets.</li>
 								<li>Built the daily verse notifications, scheduled 60 days ahead with time zone handling, and the Aathisuvadi section (109 sayings).</li>
 							</ul>
@@ -432,36 +540,55 @@
 				</div>
 
 				<div class="col-md-4 text-center d-flex ftco-animate">
-					<div class="services-1 shadow">
+					<div class="services-1 shadow project-card">
 						<span class="icon">
-							<i class="icon-graduation-cap"></i>
+							<i class="icon-qrcode"></i>
 						</span>
 						<div class="desc">
-							<h3 class="mb-2">OD Management System</h3>
-							<p class="mb-1"><em>College department app</em></p>
-							<p><strong>Flutter • JWT</strong></p>
-							<ul class="text-left pl-3">
-								<li>Built an on-duty approval app for a college department, with separate access for students, staff and HODs, and PDF generation. Used by 40+ users.</li>
+							<h3 class="project-title">Expo Leads – Offline Lead Capture App</h3>
+							<span class="project-meta">Android</span>
+							<div class="project-stack"><span>Flutter</span><span>Riverpod</span><span>SQLite (Drift)</span><span>Google ML Kit</span><span>Google Sheets and Drive APIs</span><span>Workmanager</span></div>
+							<ul class="project-points">
+								<li>Captures trade-show leads by QR badge scan, visiting card OCR or manual entry, with offline address lookup for 19,000+ Indian pincodes.</li>
+								<li>Stores leads on the phone first, then syncs them to Google Sheets in the background, with exponential-backoff retries and unique IDs that prevent duplicate rows. Covered by 51 automated tests.</li>
 							</ul>
 						</div>
 					</div>
 				</div>
 
 				<div class="col-md-4 text-center d-flex ftco-animate">
-					<div class="services-1 shadow">
+					<div class="services-1 shadow project-card">
 						<span class="icon">
-							<i class="icon-bus"></i>
+							<i class="icon-wrench"></i>
 						</span>
 						<div class="desc">
-							<h3 class="mb-2">Digistall – Hyperlocal Delivery Apps</h3>
-							<p class="mb-1"><em>Internship, Android</em></p>
-							<p><strong>Flutter • Provider • Firebase • Google Maps and Places APIs</strong></p>
-							<ul class="text-left pl-3">
-								<li>Three connected apps (customer, rider and store owner) for a 20 km delivery zone, with OTP login, catalog, cart, ride and parcel booking, and live order sync between customer and rider apps.</li>
+							<h3 class="project-title">Kaaryo – Local Services Booking Marketplace</h3>
+							<span class="project-meta">Mobile, REST API</span>
+							<div class="project-stack"><span>Flutter</span><span>Riverpod</span><span>Node.js (NestJS)</span><span>PostgreSQL</span><span>Socket.IO</span><span>Razorpay</span><span>Docker</span><span>GitHub Actions</span></div>
+							<ul class="project-points">
+								<li>One app for customers, service professionals and admins, with bookings, payments, chat, live updates and offline job management.</li>
+								<li>Blocked double bookings with a PostgreSQL exclusion constraint, and recorded Razorpay payments through signed webhooks into a double-entry ledger.</li>
 							</ul>
 						</div>
 					</div>
 				</div>
+
+				<div class="col-md-4 text-center d-flex ftco-animate">
+					<div class="services-1 shadow project-card">
+						<span class="icon">
+							<i class="icon-graduation-cap"></i>
+						</span>
+						<div class="desc">
+							<h3 class="project-title">OD Management System</h3>
+							<span class="project-meta">College department app</span>
+							<div class="project-stack"><span>Flutter</span><span>JWT</span></div>
+							<ul class="project-points">
+								<li>Built an on-duty approval app for a college department, with separate access for students, staff and HODs, and PDF generation. Used by 40+ users.</li>
+							</ul>
+						</div>
+					</div>
+				</div>
+
 			</div>
 
 		</div>
